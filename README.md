@@ -3,6 +3,7 @@
 **Consultor web y SEO** en [Web Consulting](https://webconsulting.es), desarrollador WordPress y SEO técnico. Ayudo a empresas y profesionales a mejorar cómo se ven en Google, a que sus webs cargan bien y a que sus datos se entiendan en buscadores y asistentes de IA.
 
 🌐 Web personal: [informaticoseo.com](https://informaticoseo.com), *Un informático en el lado del SEO*
+𝕏 X: [@informaticoseo](https://x.com/informaticoseo)
 
 ## Qué hago
 
@@ -40,3 +41,4 @@ Plugin de WordPress para auditar SEO y visibilidad en buscadores de IA.
 - Web personal: [informaticoseo.com](https://informaticoseo.com)
 - Empresa: [webconsulting.es](https://webconsulting.es)
 - Plugin en WordPress.org: [Maintained.log](https://es.wordpress.org/plugins/maintained-log/)
+- X: [@informaticoseo](https://x.com/informaticoseo)
