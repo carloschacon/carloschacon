@@ -4,6 +4,7 @@
 
 🌐 Web personal: [informaticoseo.com](https://informaticoseo.com), *Un informático en el lado del SEO*
 𝕏 X: [@informaticoseo](https://x.com/informaticoseo)
+💼 LinkedIn: [Carlos Chacón Bujan](https://www.linkedin.com/in/carloschaconbujan/)
 
 ## Qué hago
 
@@ -42,3 +43,4 @@ Plugin de WordPress para auditar SEO y visibilidad en buscadores de IA.
 - Empresa: [webconsulting.es](https://webconsulting.es)
 - Plugin en WordPress.org: [Maintained.log](https://es.wordpress.org/plugins/maintained-log/)
 - X: [@informaticoseo](https://x.com/informaticoseo)
+- LinkedIn: [Carlos Chacón Bujan](https://www.linkedin.com/in/carloschaconbujan/)
